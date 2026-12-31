@@ -1,0 +1,5 @@
+1. Установить Cursor и расширение PlatformIO IDE.
+2. Открыть именно всю папку ESP32_CC1101_Blinds_Cursor_Codex_v4, а не отдельный файл.
+3. Передать агенту содержимое PROMPT_FOR_CURSOR_CODEX_RU.txt.
+4. Подключить ESP32 по USB.
+5. Агент должен сначала выполнить pio run, затем pio run -t upload.
